@@ -49,6 +49,8 @@ The identity combines the architectural character of the monogram with the restr
 
 LULU TOM supplies clothing to figures across the CharliVerse, including original designs associated with [Charlotte Joanne](/charlipedia/charlotte-joanne/) and [Alex](/charlipedia/alex/).
 
+The house does not make shoes. Ludovica Tommasi and the shoemaker [Pippa Johns](/charlipedia/pippa-johns/) are independent peers and collaborators: Lulu dresses the woman, and Pippa makes what she stands in.
+
 ## Behind the scenes
 
 LULU TOM is a fictional Italian fashion house within the CharliVerse. It belongs to the CharliVerse, not to Blind Ant or Carrados, and it grew from commissions rather than an invented backstory.

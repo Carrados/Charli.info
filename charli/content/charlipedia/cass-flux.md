@@ -23,6 +23,8 @@ Where Char delivers a frontal verdict, Cass changes the angle. She tilts the fra
 
 Cass knows through movement, texture and the felt sense of a space. The body arrives before the message. Her art reports from a perceptual system that does not depend on visual confirmation, in language the visual world can almost, but not quite, translate.
 
+Tights are her signature, TOMMI's Glitch above all, so her boots stop at the ankle: black chukkas made for her by [Pippa Johns](/charlipedia/pippa-johns/), cut to leave the pattern in view.
+
 She is queer and fluid. Categories are provisional; identities can move; structures are arrangements that could be rearranged. She sees the seams where something is held together by assumption rather than necessity, and pulls until the assumption becomes visible.
 
 That position gives her room to work. It also leaves her lonely. The margin is her natural habitat, but she needs relationships that keep her connected to the people the work is meant to serve.
