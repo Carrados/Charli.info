@@ -4,7 +4,7 @@ description: LULU TOM is an Italian fashion house founded and led by Ludovica To
 status: canon
 ---
 
-**LULU TOM** is an Italian fashion house founded and led by the designer Ludovica Tommasi, known professionally as Lulu Tom.
+**LULU TOM** is an Italian fashion house founded and led by the designer Ludovica Tommasi, known professionally as Lulu Tom. She is from Bologna, with a connection to the fashion industry in Milan.
 
 The house specialises in contemporary womenswear, combining architectural simplicity with a close attention to the relationship between clothing, the body and the garments worn beneath.
 
@@ -16,15 +16,23 @@ LULU TOM operates through its principal house and two associated labels: **LT Be
 
 LULU TOM is the principal fashion house, producing dresses, contemporary womenswear and individual commissions. Its work includes original occasionwear and wedding gowns.
 
-**LT Beneath** is the house's foundation-wear label, specialising in bras, bodysuits and other garments designed to shape and support the silhouette. It has a particular interest in fuller-bust construction.
+**LT Beneath** is the house's foundation-wear label, specialising in bras, bodysuits and other garments designed to shape and support the silhouette. It has a particular interest in fuller-bust construction. Its pieces are named by item and colour, such as High-Leg Bodysuit — Powder Blue.
 
-**TOMMI** is the house's younger, more experimental label. Its work includes expressive legwear, unconventional patterns and bold colour. TOMMI is also the name of a fragrance associated with the label.
+**TOMMI**, or TOMMI by LULU TOM, is the house's younger, more experimental label, named after Lulu's girlhood nickname. Its work includes expressive legwear, unconventional patterns and bold colour; its tights range for AW27 is TOMMI LEGWARE. TOMMI is also the name of a fragrance associated with the label.
+
+## Lulu's approach
+
+Lulu works from fit, fabric, cut, proportion and the way clothes move on a body. A commission may call for something practical, sensual, playful or daring, and she follows the commission.
+
+## Mina, the first commission
+
+The house's first known commission is [Mina](/charlipedia/mina/), a very short sweater dress in Petrol, made for [Charlotte Joanne](/charlipedia/charlotte-joanne/) and worn with Iceberg Polar. Charlotte Joanne was Lulu's first client; [Alex](/charlipedia/alex/) is another.
 
 ## Collaborations
 
-Ludovica Tommasi also works as a consultant designer for [Iceberg Hosiery](/charlipedia/iceberg-hosiery/).
+Ludovica Tommasi is the credited principal designer of [Iceberg Hosiery](/charlipedia/iceberg-hosiery/), as a paid, independent consultant rather than an employee. LULU TOM is her own house, not a line of Iceberg.
 
-The collaboration includes **LT for Iceberg**, a limited-run collection combining Iceberg's hosiery expertise with the design language of LULU TOM.
+The collaboration includes **LT for Iceberg**, a proposed limited-run, higher-end collection combining Iceberg's hosiery expertise with the design language of LULU TOM. Its garments and dates are not yet set.
 
 The relationship is a collaboration between independent businesses rather than a parent–subsidiary arrangement.
 
