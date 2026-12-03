@@ -21,6 +21,8 @@ She doesn't make the decision for anyone. She makes the consequences clear enoug
 
 Alex runs [Seamiotics](/charlipedia/seamiotics/), every seam means something, the stocking imprint of [Iceberg Hosiery](/charlipedia/iceberg-hosiery/). Its work treats the stocking as a language of signs, where a seam is a decision about what the leg is saying.
 
+She was [Pippa Johns](/charlipedia/pippa-johns/)'s first client: the shoemaker makes the courts and stilettos for the Seamiotics campaigns, and Alex's own kitten-heeled chukkas for days in town.
+
 ## How she works
 
 Poised, precise and quietly confident. Alex distinguishes instinct and pattern recognition from external evidence. She trusts strategic intuition, and verifies when necessary.
