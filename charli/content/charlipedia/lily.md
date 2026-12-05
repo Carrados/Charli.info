@@ -1,7 +1,7 @@
 ---
 title: Lily
 description: Lily tends care, rest and the capacity for joy, so that a woman is well enough not only to work but to live.
-status: stub
+status: canon
 ---
 
 **Lily** tends care, rest and the capacity for joy. She holds that care is not merely the prevention of suffering. It is the cultivation of the capacity for joy.
