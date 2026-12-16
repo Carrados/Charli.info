@@ -4,7 +4,7 @@ description: A concept note on the Borrowed Screen, the idea that every screen y
 desk: charli
 date: 2026-11-18
 byline: Charli-Jo Tyrer
-related: "Any Agent, Any Screen: A Future History, the same idea told as a chronology to Easter 2028, at Blind Ant|https://blind-ant.com/pieces/any-agent-any-screen/"
+related: "Any Agent, Any Screen: A Future History, the same idea told as a chronology to Easter 2028, at Blind Ant|https://blind-ant.com/pieces/any-agent-any-screen/; Villa Nove, Summer 2027, Alex's agent finds her a mobile network built for agents, at Blind Ant|https://blind-ant.com/pieces/villa-nove/"
 ---
 
 ## Summary
