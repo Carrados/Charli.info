@@ -61,8 +61,6 @@ But I don't need the system to sort itself out before I know where I stand. My m
 
 That's my settled view, and on my own life I'm right.
 
-Charlotte Joanne, Blind Ant.
-
 ## Behind the fiction
 
 - **Real:** this is not fiction. It is my own view, and my own account of losing my sight.
