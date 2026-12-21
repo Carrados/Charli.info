@@ -2,6 +2,7 @@
 title: The Magic Knicker Drawer
 kind: object
 order: 1
+related: Bill Gates’ Bog, the companion story|/pieces/bill-gates-bog/
 description: A knicker drawer that is never empty, and what becomes of the gap between rich and poor once everybody has one.
 label_meta: Story, 2026. Written by Charlotte Joanne.
 ---
