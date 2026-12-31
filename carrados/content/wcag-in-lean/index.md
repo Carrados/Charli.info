@@ -35,7 +35,7 @@ This project asks how much of digital accessibility could work like that, and wh
 
 - The strongest results are about the text of WCAG, not about websites. They are the six notes below.
 - Two experiments tried to judge colour contrast by inspecting finished web pages. Both failed the pass marks set for them in advance.
-- The by-construction idea came out of those two failures. It is a hypothesis, not a result. A third experiment to test it was written down in advance on 31 December 2026 and is still running. I report nothing from it here.
+- The by-construction idea came out of those two failures. A third experiment, written down in advance on 31 December 2026, tested it the same day, and it failed too. A deliberately restricted way of writing pages could not rebuild two real sites closely enough, and an independent attacker got unreadable text past its checker. Nobody found a way to break its structural guarantees. The results and the review are in the repository.
 - The work behind the notes was done on 9 and 10 December 2026 by AI agents, [Claude](https://claude.ai/), working to my direction. Other AI agents reviewed it. The notes were written up on 31 December 2026.
 - It has not been peer reviewed. No human expert has checked it line by line.
 - Nothing here has been raised with W3C.
