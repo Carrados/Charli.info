@@ -22,7 +22,7 @@ Written on 1 January 2027. Everything here is as things stood that day.
 
 In October 2026 Terence Tao, probably the most respected mathematician alive, said that proving the Riemann hypothesis would take something beyond current AI, and suggested it might happen around 2050. It happened five weeks later.
 
-That is the difficulty with explaining 2026 to anyone who is not a mathematician. The names mean nothing, and “AI solved some maths problems” sounds like a calculator getting better. This is a thought experiment. We take the shape of the year maths had and lay it over fields people can feel in their gut.
+That is the difficulty with explaining 2026 to anyone who is not a mathematician. The names mean nothing, and “AI solved some maths problems” sounds like a calculator got better. This is a thought experiment. We take the shape of the year maths had and lay it over fields people can feel in their gut.
 
 It is not a prediction. The caveats come further down, there are a lot of them, and they matter more than the simulation does.
 
