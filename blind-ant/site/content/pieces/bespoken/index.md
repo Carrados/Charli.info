@@ -6,14 +6,14 @@ date: 2027-01-02
 related: Any Agent, Any Screen, the strand about agents borrowing every screen|https://blind-ant.com/pieces/any-agent-any-screen/
 description: A press release from January 2028 announcing Bespoken, an operating system that ships with no interface of its own and makes one to measure for each person.
 label_title: Bespoken
-label_meta: Piece, 2027. Design fiction, a press release from a year ahead. Directed by Charlotte Joanne; written with Claude.
+label_meta: Piece, 2027. Design fiction, a press release from a year ahead and a short story. Directed by Charlotte Joanne; written with Claude.
 label: |
   A press release from January 2028 announcing Bespoken, an operating system that ships with no interface of its own and makes one to measure for each person.
 ---
 
 ## About the Piece
 
-You are at Blind Ant, where I make things to think with. This one is design fiction: a press release dated a year from now, for an operating system that doesn't exist. I am quoted in it, which I am looking forward to. The idea arrived on 2 January 2027, and Claude and I wrote it that day.
+You are at Blind Ant, where I make things to think with. This one is design fiction: a press release dated a year from now, for an operating system that doesn't exist. I am quoted in it, which I am looking forward to. The idea arrived on 2 January 2027, and Claude and I wrote it that day. After the release comes a short story, First Meeting: the first ten minutes with one.
 
 ## The press release
 
@@ -45,9 +45,14 @@ Bespoken 1.0 is free and open source.
 
 *"How many people are there?"*
 
+## Objects
+
+<!-- objects -->
+
 ## Behind the fiction
 
-- **Imagined:** Bespoken, its release, its three rules, the launch and everything said at it. Nothing dated 2028 has happened.
+- **Imagined:** Bespoken, its release, its three rules, the launch and everything said at it, and the first meeting. Nothing dated 2028 has happened.
+- **Real:** [NVDA](https://www.nvaccess.org/), the free screen reader in the story, and the rising tones it plays when it starts. Its part in the story is imagined.
 - **Real:** agent-first systems. In December 2026 the Linux distribution Omarchy [gave its agent a desktop of its own](https://github.com/omacom/omarchy/pull/23352), with its own pointer, keyboard and clipboard. The person's desktop stayed as it was.
 - **Real:** the parts. Agents can already send an interface for a host to draw, through [MCP Apps](https://blog.modelcontextprotocol.io/posts/2026-01-26-mcp-apps/) and Google's [A2UI](https://a2ui.org/), though only inside chat windows. Nobody has yet built a whole operating system that way.
 - **Real:** the reason for the third rule. Menus that rearranged themselves were tested in the 1980s and people found them disorienting. In 2004 [Leah Findlater and Joanna McGrenere's comparison of menus](https://www.cs.ubc.ca/labs/edapt/papers/findlater2004.pdf) found that people preferred menus they arranged themselves to menus that adapted for them, and were no faster with the adapting kind.
