@@ -13,7 +13,7 @@ label: |
 
 ## About the Piece
 
-You are at Blind Ant, where I make things to think with. This one is design fiction: a press release dated a year from now, for an operating system that doesn't exist. I am quoted in it, which I am looking forward to. The idea arrived on 2 January 2027, and Claude and I wrote it that day. After the release comes a short story, First Meeting: the first ten minutes with one.
+You are at Blind Ant, where I make things to think with. This one is design fiction: a press release dated a year from now, for an operating system that doesn't exist. I am quoted in it, which I am looking forward to. The idea arrived on 2 January 2027, and Claude and I wrote it that day. After the release comes a short story, First Meeting: the first ten minutes with it.
 
 ## The press release
 
